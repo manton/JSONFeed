@@ -8,6 +8,7 @@
 * [Go package](https://github.com/st3fan/jsonfeed) by Stefan Arentz
 * [Go package](https://github.com/kr/jsonfeed) by Keith Rarick
 * [Go package](https://github.com/gopherlibs/jsonfeed) by Ricardo N Feliciano
+* [Go JSON Feed 1.1 library and payment webhook feed generator](https://github.com/Paymos-labs/paymos-jsonfeed) by [Paymos Labs](https://paymos.io/)
 * [Jekyll feed template](https://github.com/vallieres/jekyll-json-feed) by Alexandre Vallières-Lagacé
 * [Jekyll feed with attachments](https://github.com/tedchoward/tidbits/blob/master/feed.json) by Ted Howard
 * [Movable Type template](https://gist.github.com/walt/8da71fead3b8ba321f91efd954f0cb32) by Walt Grayson
